@@ -1,0 +1,14 @@
+node_modules/
+.svelte-kit/
+build/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.pnpm-store/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+coverage/
